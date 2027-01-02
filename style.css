@@ -1,0 +1,10 @@
+body { margin: 0; font-family: Arial, sans-serif; background: #0d1b2a; color: #fff; }
+header { display: flex; flex-wrap: wrap; gap: 10px; padding: 16px; align-items: center; }
+h1 { margin: 0 auto 0 0; }
+input, button { padding: 8px 12px; border-radius: 6px; border: none; }
+button { cursor: pointer; background: #01b4e4; color: #fff; }
+#message, .credit { text-align: center; }
+#movies { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 16px; padding: 16px; }
+.card { background: #1b263b; border-radius: 8px; padding: 8px; }
+.card img { width: 100%; border-radius: 6px; cursor: pointer; }
+dialog { max-width: 500px; border-radius: 10px; }
